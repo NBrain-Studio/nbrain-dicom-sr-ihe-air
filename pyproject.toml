@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbrain-dicom-sr-ihe-air"
+version = "1.0.0"
+description = "DICOM PS3.16 TID 1500 Structured Reporting, IHE AI Results (AIR) & HL7 FHIR R4 translator MCP"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Eng. Nadeem Mohamed Badr El-Din", email = "hi@nadeembadr.com"}
+]
+keywords = ["dicom-sr", "tid-1500", "ihe-air", "hl7-fhir", "radiology-ai", "cephalometrics", "mcp", "nbrain"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+
+[project.urls]
+Homepage = "https://nbra.in"
+Author = "https://nadeembadr.com"
+Repository = "https://github.com/NBrain-Studio/nbrain-dicom-sr-ihe-air"
+
+[project.scripts]
+nbrain-dicom-sr-mcp = "nbrain_dicom_sr_ihe_air.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

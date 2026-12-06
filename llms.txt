@@ -1,0 +1,8 @@
+# nbrain-dicom-sr-ihe-air
+
+> DICOM PS3.16 TID 1500 Structured Reporting, IHE AI Results (AIR) & HL7 FHIR R4 translator MCP
+
+## Core Files
+- [README.md](https://github.com/NBrain-Studio/nbrain-dicom-sr-ihe-air/blob/main/README.md): Complete API, CLI, and MCP usage guide.
+- [AGENTS.md](https://github.com/NBrain-Studio/nbrain-dicom-sr-ihe-air/blob/main/AGENTS.md): Coding agent instructions and invariants.
+- [server.json](https://github.com/NBrain-Studio/nbrain-dicom-sr-ihe-air/blob/main/server.json): Official Model Context Protocol Registry manifest.

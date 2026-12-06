@@ -1,0 +1,41 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "nbrain-dicom-sr-ihe-air",
+  "version": "1.0.0",
+  "description": "DICOM PS3.16 TID 1500 Structured Reporting, IHE AI Results (AIR) & HL7 FHIR R4 translator MCP",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "codeRepository": "https://github.com/NBrain-Studio/nbrain-dicom-sr-ihe-air",
+  "programmingLanguage": [
+    "Python",
+    "Rust"
+  ],
+  "operatingSystem": [
+    "Linux",
+    "Windows",
+    "macOS"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Nadeem Mohamed",
+      "familyName": "Badr El-Din",
+      "@id": "https://orcid.org/0009-0005-5836-2631",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "NBrain",
+        "url": "https://nbra.in"
+      }
+    }
+  ],
+  "keywords": [
+    "dicom-sr",
+    "tid-1500",
+    "ihe-air",
+    "hl7-fhir",
+    "radiology-ai",
+    "cephalometrics",
+    "mcp",
+    "nbrain"
+  ]
+}

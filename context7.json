@@ -1,0 +1,12 @@
+{
+  "projectTitle": "nbrain-dicom-sr-ihe-air: Radiology AI DICOM PS3.16 TID 1500 Structured Reporting, IHE AI Results (AIR) & HL7 FHIR R4 Translator",
+  "description": "DICOM PS3.16 TID 1500 Structured Reporting, IHE AI Results (AIR) & HL7 FHIR R4 translator MCP",
+  "folders": [
+    "src",
+    "tests"
+  ],
+  "rules": [
+    "Never pass IEEE-754 binary float to monetary, emissions, or clinical confidence validators; pass Decimal or string.",
+    "Run python -m unittest discover -s tests -v before every release."
+  ]
+}
